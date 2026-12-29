@@ -16,6 +16,14 @@ Marjyo は、受託開発・SI のための仕様書エディタです。要件�
 | 脆弱性の報告 | [セキュリティポリシー](https://github.com/marjyo/marjyo/security/policy) |
 | そのほかのお問い合わせ | [support@marjyo.com](mailto:support@marjyo.com) |
 
+## リポジトリ
+
+| リポジトリ | 内容 |
+|---|---|
+| [marjyo](https://github.com/marjyo/marjyo) | アプリの配布（Releases）と、不具合・要望の受け付け |
+| [kiban](https://github.com/marjyo/kiban) | Spring Boot 3、Vue 3、Python の基盤プロジェクト（準備中） |
+| [samples](https://github.com/marjyo/samples) | 仕様書、画面設計書、DB設計書のサンプル（準備中） |
+
 Marjyo はプロプライエタリソフトウェアです。アプリのソースコードは公開していません。
 
 ---
@@ -37,5 +45,13 @@ Marjyo is a specification editor for contract development and system integration
 | Bug reports and feature requests | [Issues in marjyo/marjyo](https://github.com/marjyo/marjyo/issues/new/choose) |
 | Vulnerability reports | [Security policy](https://github.com/marjyo/marjyo/security/policy) |
 | Other inquiries | [support@marjyo.com](mailto:support@marjyo.com) |
+
+### Repositories
+
+| Repository | Contents |
+|---|---|
+| [marjyo](https://github.com/marjyo/marjyo) | App downloads (Releases), bug reports and feature requests |
+| [kiban](https://github.com/marjyo/kiban) | Base projects for Spring Boot 3, Vue 3 and Python (in preparation) |
+| [samples](https://github.com/marjyo/samples) | Sample specifications, screen designs and database designs (in preparation) |
 
 Marjyo is proprietary software. The application source code is not public.
